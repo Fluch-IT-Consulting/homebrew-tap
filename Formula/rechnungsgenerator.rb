@@ -1,8 +1,8 @@
 class Rechnungsgenerator < Formula
   desc "Erzeugt aus YAML eine deutsche Rechnung als geprüftes PDF/A-1b"
   homepage "https://github.com/Fluch-IT-Consulting/rechnungsgenerator"
-  url "https://github.com/Fluch-IT-Consulting/rechnungsgenerator/releases/download/v0.10.0/rechnungsgenerator-0.10.0.zip"
-  sha256 "096f135094d582aa2191d75da6d11967b56591a7c982decb40e1dc9f329c7bae"
+  url "https://github.com/Fluch-IT-Consulting/rechnungsgenerator/releases/download/v0.11.0/rechnungsgenerator-0.11.0.zip"
+  sha256 "f4b42a9e351dea3af4a415c55378194dd5399cf669aa14547ad105e8ab737d94"
   license "Apache-2.0"
 
   # Bewusst kein depends_on "openjdk": Bottles davon führt Homebrew nur für
