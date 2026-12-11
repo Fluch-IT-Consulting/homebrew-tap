@@ -1,8 +1,8 @@
 class Kuvertdruck < Formula
   desc "Druckt Internetmarken der Deutschen Post direkt auf Kuverts"
   homepage "https://github.com/Fluch-IT-Consulting/kuvertdruck"
-  url "https://github.com/Fluch-IT-Consulting/kuvertdruck/releases/download/v0.1.0/kuvertdruck-0.1.0.zip"
-  sha256 "99f6d0533c94dc82c707ae0ec9a0647d2499c92d27dc79f0c20577da43ab1fa8"
+  url "https://github.com/Fluch-IT-Consulting/kuvertdruck/releases/download/v0.1.1/kuvertdruck-0.1.1.zip"
+  sha256 "e08e84527717ebc1289f9d6c115a9883613244754f03ceb52498f0876bd777e5"
   license "Apache-2.0"
 
   # Bewusst kein depends_on "openjdk": Bottles davon führt Homebrew nur für
